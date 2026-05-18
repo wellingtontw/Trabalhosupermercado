@@ -1,0 +1,15 @@
+C:\xampp\htdocs\Sistema_Supermercado\obj\Debug\net10.0-windows\Sistema_Supermercado.csproj.AssemblyReference.cache
+C:\xampp\htdocs\Sistema_Supermercado\obj\Debug\net10.0-windows\Sistema_Supermercado.Clientes.resources
+C:\xampp\htdocs\Sistema_Supermercado\obj\Debug\net10.0-windows\Sistema_Supermercado.Compras.resources
+C:\xampp\htdocs\Sistema_Supermercado\obj\Debug\net10.0-windows\Sistema_Supermercado.Configuracao.resources
+C:\xampp\htdocs\Sistema_Supermercado\obj\Debug\net10.0-windows\Sistema_Supermercado.Form1.resources
+C:\xampp\htdocs\Sistema_Supermercado\obj\Debug\net10.0-windows\Sistema_Supermercado.Fornecedores.resources
+C:\xampp\htdocs\Sistema_Supermercado\obj\Debug\net10.0-windows\Sistema_Supermercado.Produtos.resources
+C:\xampp\htdocs\Sistema_Supermercado\obj\Debug\net10.0-windows\Sistema_Supermercado.Relatorios.resources
+C:\xampp\htdocs\Sistema_Supermercado\obj\Debug\net10.0-windows\Sistema_Supermercado.Sair.resources
+C:\xampp\htdocs\Sistema_Supermercado\obj\Debug\net10.0-windows\Sistema_Supermercado.csproj.GenerateResource.cache
+C:\xampp\htdocs\Sistema_Supermercado\obj\Debug\net10.0-windows\Sistema_Supermercado.GeneratedMSBuildEditorConfig.editorconfig
+C:\xampp\htdocs\Sistema_Supermercado\obj\Debug\net10.0-windows\Sistema_Supermercado.AssemblyInfoInputs.cache
+C:\xampp\htdocs\Sistema_Supermercado\obj\Debug\net10.0-windows\Sistema_Supermercado.AssemblyInfo.cs
+C:\xampp\htdocs\Sistema_Supermercado\obj\Debug\net10.0-windows\Sistema_Supermercado.csproj.CoreCompileInputs.cache
+C:\xampp\htdocs\Sistema_Supermercado\obj\Debug\net10.0-windows\Sistema_Supermercado.sourcelink.json
